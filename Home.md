@@ -3,9 +3,9 @@ This Anti Cheat is still in development, so you can expect to trigger some false
 
 Known issues:
 
-- Jumping on a bed or slime block will sometimes trigger **FLIGHT** detection.
+- Jumping on a slime block will sometimes trigger **FLIGHT** detection.
 
-- Getting knockback from explosions or entities such as golems or the edragon will trigger **FLIGHT** detection.
+- Getting knockback from explosions or entities such as golems or the edragon might trigger **FLIGHT** detection.
 
 - Landing on some non-solid blocks will prevent **NOFALL** from triggering. This is a temporary measure to prevent false-positives.
 
