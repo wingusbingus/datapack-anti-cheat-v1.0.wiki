@@ -14,3 +14,5 @@ Known issues:
 /
 
 Reporting any bugs is appreciated.
+
+Ps.: If you on spigot or bukkit, just run a normal AC plugin instead of a datapack.
